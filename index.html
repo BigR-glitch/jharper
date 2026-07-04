@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>JHARPER PHOTOGRAPHY — Photography & Videography</title>
+<title>Kiwigold Photography — Corporate, Weddings & Portraits</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Jost:wght@200;300;400;500&family=Abril+Fatface&display=swap" rel="stylesheet"/>
 <style>
 :root {
@@ -35,7 +35,10 @@ body {
   background: var(--obsidian);
   color: var(--text);
   overflow-x: hidden;
+  cursor: default;
 }
+
+
 
 /* ── NAV ── */
 nav {
@@ -57,43 +60,39 @@ nav.scrolled { padding: 1rem 4rem; }
   font-family: 'Playfair Display', serif;
   text-decoration: none;
   position: relative; z-index: 1;
-  display: inline-flex; flex-direction: column; line-height: 1;
-  gap: 7px;
+  display: inline-flex; align-items: center; line-height: 1;
 }
-.nav-logo .logo-the {
-  font-size: 0.52rem; letter-spacing: 0.48em; text-transform: uppercase;
-  color: var(--champagne); font-style: normal; font-weight: 400;
-  font-family: 'Jost', sans-serif;
-}
+.nav-logo .logo-text { display: flex; flex-direction: column; gap: 3px; }
 .nav-logo .logo-main {
-  font-size: 1.5rem; letter-spacing: 0.01em;
-  font-style: normal; line-height: 1;
-  position: relative;
-  display: inline-flex; align-items: center; gap: 0.1em;
+  font-size: 1.22rem; font-weight: 400; letter-spacing: 0.06em;
+  color: var(--ivory); font-style: normal; line-height: 1;
+  position: relative; white-space: nowrap;
 }
+.nav-logo .logo-main::before {
+  content: '';
+  position: absolute; left: -1rem; top: 50%; transform: translateY(-50%);
+  width: 5px; height: 5px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--champagne-lt), var(--champagne-dk));
+  opacity: 0; transition: opacity 0.4s var(--transition);
+}
+.nav-logo:hover .logo-main::before { opacity: 1; }
 .nav-logo .logo-main::after {
   content: '';
-  position: absolute; bottom: -7px; left: 0; right: 0; height: 1px;
-  background: var(--champagne);
-  transform: scaleX(0); transform-origin: left;
-  transition: transform 0.35s var(--transition);
+  position: absolute; bottom: -4px; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, var(--champagne), var(--wave), transparent);
+  border-radius: 2px; transform: scaleX(0); transform-origin: left;
+  transition: transform 0.45s var(--transition);
 }
 .nav-logo:hover .logo-main::after { transform: scaleX(1); }
-.nav-logo .logo-main em {
-  font-style: italic; color: var(--champagne); font-weight: 300;
+.nav-logo .logo-main .logo-kiwi {
+  font-style: normal; color: var(--ivory); font-weight: 300;
 }
-.nav-logo .logo-initial {
-  font-family: 'Playfair Display', serif; font-weight: 800; font-style: normal;
-  color: var(--ivory);
-}
-.nav-logo .logo-name {
-  font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700;
-  color: var(--champagne);
+.nav-logo .logo-main .logo-gold {
+  font-style: italic; color: var(--champagne); font-weight: 500;
 }
 .nav-logo .logo-sub {
-  font-size: 0.46rem; letter-spacing: 0.4em; text-transform: uppercase;
+  font-size: 0.44rem; letter-spacing: 0.38em; text-transform: uppercase;
   color: var(--text-dim); font-family: 'Jost', sans-serif; font-weight: 300;
-  padding-left: 0.05em;
 }
 
 .nav-center {
@@ -171,10 +170,10 @@ section.active { display: block; }
 }
 
 /* Hero slides backgrounds */
-.hero-slide:nth-child(1) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1800&q=85'); }
-.hero-slide:nth-child(2) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1800&q=85'); }
-.hero-slide:nth-child(3) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1800&q=85'); }
-.hero-slide:nth-child(4) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1800&q=85'); }
+.hero-slide:nth-child(1) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360759/IMG_7572.JPG_jbu1b9.jpg'); }
+.hero-slide:nth-child(2) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360763/IMG_9476.JPG_ngslc0.jpg'); }
+.hero-slide:nth-child(3) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://res.cloudinary.com/dsrigtvy4/image/upload/v1782363365/IMG_1055.JPG_mbiodr.jpg'); }
+.hero-slide:nth-child(4) { background-image: linear-gradient(135deg, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0.15) 100%), url('https://res.cloudinary.com/dsrigtvy4/image/upload/v1782263706/_A9A9509_gmbvp3.jpg'); }
 
 .hero-vignette {
   position: absolute; inset: 0;
@@ -257,9 +256,6 @@ section.active { display: block; }
 
 @keyframes slideRight { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
-
-/* ── 3D TILT (feature / pricing cards) ── */
-.tilt-3d { transition: transform 0.25s var(--transition); will-change: transform; transform-style: preserve-3d; }
 
 /* ── STATS BAR ── */
 .stats-strip {
@@ -393,53 +389,6 @@ section.active { display: block; }
 }
 .filter-btn.active, .filter-btn:hover { border-color: var(--champagne); color: var(--champagne); background: rgba(212,175,110,0.06); }
 
-/* ── VIDEO CARD ── */
-.video-card {
-  break-inside: avoid; margin-bottom: 14px; position: relative;
-  overflow: hidden; border-radius: 2px; cursor: pointer;
-  background: var(--obsidian3);
-}
-.video-card img {
-  width: 100%; display: block;
-  transition: transform 0.8s var(--transition), filter 0.5s;
-  filter: brightness(0.7);
-}
-.video-card:hover img { transform: scale(1.06); filter: brightness(0.45); }
-.video-play-btn {
-  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-  width: 64px; height: 64px; border-radius: 50%;
-  background: rgba(212,175,110,0.9); display: flex; align-items: center; justify-content: center;
-  transition: transform 0.3s, background 0.3s; z-index: 3;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
-}
-.video-card:hover .video-play-btn { transform: translate(-50%, -50%) scale(1.15); background: var(--champagne); }
-.video-play-icon {
-  width: 0; height: 0;
-  border-style: solid; border-width: 11px 0 11px 20px;
-  border-color: transparent transparent transparent var(--obsidian);
-  margin-left: 4px;
-}
-.video-badge {
-  position: absolute; top: 1rem; left: 1rem; z-index: 3;
-  background: rgba(8,8,8,0.8); border: 1px solid rgba(212,175,110,0.35);
-  color: var(--champagne); font-size: 0.58rem; letter-spacing: 0.2em;
-  text-transform: uppercase; padding: 0.3rem 0.7rem; border-radius: 2px;
-  display: flex; align-items: center; gap: 0.4rem;
-}
-.video-duration {
-  position: absolute; bottom: 1rem; right: 1rem; z-index: 3;
-  background: rgba(8,8,8,0.7); color: var(--ivory);
-  font-size: 0.72rem; padding: 0.2rem 0.5rem; border-radius: 2px;
-}
-.video-overlay {
-  position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(8,8,8,0.85) 0%, transparent 55%);
-  opacity: 0; transition: opacity 0.4s; z-index: 2;
-  display: flex; align-items: flex-end; padding: 1.5rem;
-}
-.video-card:hover .video-overlay { opacity: 1; }
-.video-caption { font-family: 'Playfair Display', serif; font-size: 1rem; font-style: italic; color: var(--ivory); }
-
 .masonry { columns: 4; column-gap: 14px; max-width: 1600px; margin: 0 auto; }
 @media (max-width: 1200px) { .masonry { columns: 3; } }
 @media (max-width: 900px) { .masonry { columns: 2; } }
@@ -463,6 +412,107 @@ section.active { display: block; }
 }
 .photo-card:hover .photo-overlay { opacity: 1; }
 .photo-caption { font-family: 'Playfair Display', serif; font-size: 1rem; font-style: italic; color: var(--ivory); }
+.photo-tag {
+  position: absolute; top: 1rem; left: 1rem; z-index: 2;
+  font-size: 0.58rem; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--champagne); background: rgba(8,8,8,0.55);
+  border: 1px solid rgba(212,175,110,0.3);
+  padding: 0.35rem 0.8rem; border-radius: 1px; backdrop-filter: blur(2px);
+}
+
+/* ── GALLERY CARD NAV ARROWS ── */
+.card-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  z-index: 3; display: flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: rgba(8,8,8,0.55); backdrop-filter: blur(4px);
+  border: 1px solid rgba(212,175,110,0.35); color: var(--champagne);
+  font-size: 1.1rem; line-height: 1; cursor: pointer;
+  opacity: 0; transition: opacity 0.3s, background 0.3s, border-color 0.3s, transform 0.3s;
+  pointer-events: none;
+}
+.card-nav-prev { left: 0.65rem; }
+.card-nav-next { right: 0.65rem; }
+.photo-card:hover .card-nav { opacity: 1; pointer-events: all; transform: translateY(-50%) scale(1); }
+.card-nav:hover { background: var(--champagne); color: var(--obsidian); border-color: var(--champagne); }
+.card-nav-prev:hover { transform: translateY(-50%) scale(1.08) translateX(-2px); }
+.card-nav-next:hover { transform: translateY(-50%) scale(1.08) translateX(2px); }
+
+/* ── FILMS ── */
+#films { display: none; padding: 6rem 3rem 4rem; }
+#films.active { display: block; }
+.films-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem;
+  max-width: 1300px; margin: 4rem auto 0;
+}
+@media (max-width: 1000px) { .films-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .films-grid { grid-template-columns: 1fr; } }
+
+.film-card {
+  position: relative; overflow: hidden; border-radius: 3px; cursor: pointer;
+  aspect-ratio: 4/5; background: var(--obsidian3);
+  border: 1px solid rgba(212,175,110,0.1);
+}
+.film-card img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform 0.9s var(--transition), filter 0.5s;
+  filter: brightness(0.62) saturate(0.95);
+}
+.film-card:hover img { transform: scale(1.06); filter: brightness(0.45) saturate(1.05); }
+.film-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(8,8,8,0.92) 0%, rgba(8,8,8,0.1) 55%);
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 1.6rem;
+}
+.film-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.film-duration {
+  font-size: 0.62rem; letter-spacing: 0.12em; color: var(--ivory);
+  background: rgba(8,8,8,0.55); border: 1px solid rgba(248,243,236,0.2);
+  padding: 0.3rem 0.7rem; border-radius: 1px;
+}
+.film-play {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  width: 64px; height: 64px; border-radius: 50%;
+  background: rgba(212,175,110,0.18); border: 1.5px solid var(--champagne);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.35s var(--transition); backdrop-filter: blur(2px);
+}
+.film-play::after {
+  content: ''; width: 0; height: 0;
+  border-style: solid; border-width: 9px 0 9px 15px;
+  border-color: transparent transparent transparent var(--champagne);
+  margin-left: 3px;
+}
+.film-card:hover .film-play { background: var(--champagne); transform: translate(-50%,-50%) scale(1.1); }
+.film-card:hover .film-play::after { border-color: transparent transparent transparent var(--obsidian); }
+.film-bottom { }
+.film-cat { font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--champagne); margin-bottom: 0.5rem; }
+.film-title { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 300; color: var(--ivory); line-height: 1.25; }
+
+.films-intro { text-align: center; max-width: 640px; margin: 1.5rem auto 0; font-size: 0.92rem; line-height: 1.85; color: var(--text-dim); }
+
+/* ── FILM MODAL ── */
+.film-modal {
+  position: fixed; inset: 0; z-index: 900; background: rgba(4,4,4,0.92);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; visibility: hidden; transition: opacity 0.3s; padding: 2rem;
+}
+.film-modal.open { opacity: 1; visibility: visible; }
+.film-modal-inner {
+  max-width: 560px; width: 100%; background: var(--obsidian2);
+  border: 1px solid rgba(212,175,110,0.2); border-radius: 3px; overflow: hidden;
+  text-align: center;
+}
+.film-modal-img { width: 100%; aspect-ratio: 16/10; object-fit: cover; filter: brightness(0.7); }
+.film-modal-body { padding: 2.2rem; }
+.film-modal-title { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--ivory); margin-bottom: 0.8rem; }
+.film-modal-text { font-size: 0.85rem; color: var(--text-dim); line-height: 1.8; margin-bottom: 1.6rem; }
+.film-modal-close {
+  position: absolute; top: 1rem; right: 1rem; width: 38px; height: 38px;
+  border-radius: 50%; background: rgba(8,8,8,0.6); border: 1px solid rgba(248,243,236,0.2);
+  color: var(--ivory); font-size: 1rem; cursor: pointer; z-index: 2;
+}
 
 /* ── ABOUT ── */
 #about { display: none; padding: 6rem 4rem 4rem; }
@@ -621,6 +671,55 @@ section.active { display: block; }
 .plan-feature .check { color: var(--champagne); font-size: 0.7rem; }
 .plan-feature .cross { color: var(--text-dim); opacity: 0.4; font-size: 0.7rem; }
 
+/* ── PRICING: dual price + extras + notes (added) ── */
+.pricing-topnote {
+  text-align: center; font-size: 0.78rem; letter-spacing: 0.08em;
+  color: var(--text-dim); margin: -1.5rem auto 2.5rem; max-width: 600px;
+  font-style: italic;
+}
+.pricing-topnote em { color: var(--champagne); font-style: normal; }
+
+.plan-price-dual { display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 2rem; }
+.price-option {
+  display: flex; align-items: baseline; justify-content: space-between;
+  padding-bottom: 0.7rem; border-bottom: 1px dashed rgba(212,175,110,0.18);
+}
+.price-option:last-child { border-bottom: none; padding-bottom: 0; }
+.price-option-label { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-dim); }
+.price-option-value { font-family: 'Playfair Display', serif; font-size: 1.7rem; font-weight: 300; color: var(--ivory); }
+.price-option-value .cur { font-size: 1rem; color: var(--champagne); margin-right: 0.15rem; }
+
+.plan-extra-tag {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.72rem; color: var(--champagne-lt);
+  background: rgba(212,175,110,0.08); border: 1px solid rgba(212,175,110,0.2);
+  padding: 0.5rem 0.9rem; border-radius: 1px; margin-bottom: 2rem;
+}
+
+.pricing-notes {
+  max-width: 1100px; margin: 4rem auto 0;
+  background: var(--obsidian2); border: 1px solid rgba(212,175,110,0.14);
+  border-radius: 2px; padding: 2.8rem 3rem;
+}
+.pricing-notes-title {
+  font-family: 'Playfair Display', serif; font-style: italic; font-weight: 300;
+  font-size: 1.3rem; color: var(--champagne); margin-bottom: 1.8rem;
+}
+.notes-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem 3rem;
+}
+@media (max-width: 800px) { .notes-grid { grid-template-columns: 1fr; } }
+.note-item { display: flex; gap: 1rem; align-items: flex-start; }
+.note-icon { font-size: 1rem; color: var(--champagne); margin-top: 0.15rem; flex-shrink: 0; }
+.note-item p { font-size: 0.85rem; line-height: 1.6; color: var(--text-dim); }
+.note-item p strong { color: var(--text); font-weight: 500; }
+.pricing-contact-line {
+  margin-top: 2.2rem; padding-top: 2rem; border-top: 1px solid rgba(212,175,110,0.12);
+  text-align: center; font-size: 0.9rem; color: var(--text-dim);
+  letter-spacing: 0.04em;
+}
+.pricing-contact-line span { color: var(--champagne); letter-spacing: 0.1em; }
+
 /* ── BOOK ── */
 #book { display: none; padding: 6rem 4rem 4rem; }
 #book.active { display: block; }
@@ -677,43 +776,39 @@ textarea.form-input { resize: vertical; min-height: 110px; }
 .contact-block-val { font-size: 0.92rem; color: var(--text-dim); line-height: 1.7; }
 .contact-block-val a { color: var(--text-dim); text-decoration: none; transition: color 0.2s; }
 .contact-block-val a:hover { color: var(--champagne); }
-.social-row { display: flex; gap: 0.75rem; margin-top: 1.5rem; flex-wrap: wrap; }
-.social-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+.social-row { display: flex; gap: 0.9rem; margin-top: 1.5rem; flex-wrap: wrap; }
+.social-pill {
+  position: relative;
+  display: flex; align-items: center; justify-content: center; gap: 0.55rem;
   width: 46px; height: 46px; padding: 0;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.03);
-  backdrop-filter: blur(6px);
-  border: 1px solid rgba(212,175,110,0.22);
-  color: var(--text-dim);
-  text-decoration: none;
-  position: relative; overflow: hidden;
-  transition: transform 0.35s var(--transition), border-color 0.35s, color 0.35s, box-shadow 0.35s;
+  border: 1px solid rgba(212,175,110,0.25);
+  border-radius: 50%; color: var(--ivory); text-decoration: none;
+  background: var(--obsidian3);
+  overflow: hidden; isolation: isolate;
+  transition: border-color 0.35s, transform 0.35s var(--transition), box-shadow 0.35s;
 }
-.social-btn::before {
-  content: ''; position: absolute; inset: 0; border-radius: inherit;
-  background: linear-gradient(135deg, var(--champagne) 0%, var(--wave) 100%);
-  opacity: 0; transform: scale(0.5);
-  transition: opacity 0.35s var(--transition), transform 0.35s var(--transition);
+.social-pill::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(140deg, var(--champagne-lt) 0%, var(--champagne) 55%, var(--champagne-dk) 100%);
+  transform: translateY(105%); transition: transform 0.4s var(--transition);
 }
-.social-btn svg {
-  width: 18px; height: 18px; flex-shrink: 0; position: relative; z-index: 2;
-  fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
-  transition: transform 0.35s var(--transition);
+.social-pill svg { width: 18px; height: 18px; flex-shrink: 0; transition: transform 0.35s var(--transition); position: relative; z-index: 1; }
+.social-pill .social-label { display: none; }
+.social-pill:hover {
+  border-color: var(--champagne); transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(212,175,110,0.25);
 }
-.social-btn span { position: relative; z-index: 2; font-size: 0.75rem; letter-spacing: 0.04em; white-space: nowrap; }
-.social-btn:hover {
-  color: var(--obsidian); border-color: transparent;
-  transform: translateY(-4px);
-  box-shadow: 0 14px 30px rgba(212,175,110,0.28);
+.social-pill:hover::before { transform: translateY(0); }
+.social-pill:hover svg { color: var(--obsidian); transform: scale(1.08); }
+.social-pill.labeled {
+  width: auto; height: auto; padding: 0.6rem 1.3rem 0.6rem 1rem;
+  border-radius: 50px; gap: 0.65rem;
 }
-.social-btn:hover::before { opacity: 1; transform: scale(1); }
-.social-btn:hover svg { transform: scale(1.1) rotate(-6deg); }
-
-.social-btn--pill {
-  width: auto; height: auto; border-radius: 50px;
-  padding: 0.6rem 1.25rem 0.6rem 0.9rem;
+.social-pill.labeled .social-label {
+  display: inline-block; font-size: 0.72rem; letter-spacing: 0.04em;
+  color: var(--text-dim); transition: color 0.35s; position: relative; z-index: 1;
 }
+.social-pill.labeled:hover .social-label { color: var(--obsidian); }
 .contact-map-placeholder {
   width: 100%; aspect-ratio: 16/9; background: var(--obsidian3);
   border-radius: 2px; display: flex; align-items: center; justify-content: center;
@@ -780,67 +875,62 @@ footer {
 /* ── SPLASH SCREEN ── */
 #splash {
   position: fixed; inset: 0; z-index: 9000;
-  background: radial-gradient(ellipse at center, var(--obsidian2) 0%, var(--obsidian) 75%);
+  background: var(--obsidian);
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 1.5rem; transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
-  padding: 2rem;
+  gap: 2rem; transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
 }
 #splash.hidden { opacity: 0; pointer-events: none; transform: translateY(-20px); }
-
-.splash-logo-wrap {
-  display: flex; flex-direction: column; align-items: center; gap: 0.6rem;
-  animation: splashFadeUp 0.8s 0.2s var(--transition) both;
+.splash-logo {
+  display: flex; flex-direction: column; align-items: center; gap: 0.3rem;
+  text-align: center;
 }
-@keyframes splashFadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
-
-.splash-mark {
-  display: inline-flex; align-items: center; gap: 0.1em;
-  animation: splashFadeUp 0.8s 0.25s var(--transition) both;
-}
-.splash-initial {
-  font-family: 'Playfair Display', serif; font-weight: 800; font-style: normal;
-  font-size: clamp(2.2rem, 9.5vw, 3.6rem);
-  color: var(--ivory); line-height: 1;
-}
-.splash-name {
-  font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700;
-  font-size: clamp(2.2rem, 9.5vw, 3.6rem);
-  letter-spacing: 0.01em; line-height: 1; white-space: nowrap;
-  color: var(--champagne);
-}
-.splash-line1 {
+.splash-logo-wordmark {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(2.1rem, 10vw, 3.4rem);
-  font-weight: 700; letter-spacing: 0.1em;
-  color: var(--ivory); line-height: 1; white-space: nowrap;
+  font-size: clamp(3rem, 10vw, 5.8rem);
+  line-height: 1; white-space: nowrap; letter-spacing: 0.04em;
 }
-.splash-line1 .splash-accent { color: var(--champagne); font-style: italic; font-weight: 300; }
-.splash-line2 {
+.splash-word-kiwi {
+  font-weight: 300; font-style: normal; color: var(--ivory);
+}
+.splash-word-gold {
+  font-weight: 500; font-style: italic;
+  background: linear-gradient(135deg, var(--champagne-lt) 0%, var(--champagne) 50%, var(--champagne-dk) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.splash-logo-divider {
+  display: flex; align-items: center; gap: 0.75rem; width: 100%;
+  margin: 0.3rem 0;
+}
+.splash-logo-divider::before,
+.splash-logo-divider::after {
+  content: ''; flex: 1; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--champagne-dk));
+}
+.splash-logo-divider::after {
+  background: linear-gradient(90deg, var(--champagne-dk), transparent);
+}
+.splash-logo-divider-dot {
+  width: 4px; height: 4px; border-radius: 50%;
+  background: var(--champagne); flex-shrink: 0;
+}
+.splash-logo-photography {
   font-family: 'Jost', sans-serif;
-  font-size: clamp(0.75rem, 3.4vw, 0.95rem);
-  font-weight: 200; letter-spacing: 0.58em;
-  color: var(--champagne); opacity: 0.9; line-height: 1;
-  text-transform: uppercase; margin-left: 0.58em;
-}
-.splash-rule {
-  width: 1px; height: 40px;
-  background: linear-gradient(to bottom, transparent, var(--champagne), transparent);
-  margin: 0.2rem 0;
+  font-size: 0.68rem; font-weight: 300; letter-spacing: 0.6em;
+  text-transform: uppercase; color: var(--ivory2);
 }
 .splash-sub {
-  font-size: clamp(0.5rem, 2.5vw, 0.62rem); letter-spacing: 0.35em; text-transform: uppercase;
-  color: var(--text-dim); font-family: 'Jost', sans-serif; text-align: center;
-  animation: splashFadeUp 0.8s 0.5s var(--transition) both;
+  font-size: 0.6rem; letter-spacing: 0.4em; text-transform: uppercase;
+  color: var(--text-dim); font-family: 'Jost', sans-serif;
 }
 .splash-wave {
-  width: 100px; height: 2px; position: relative; overflow: hidden;
-  background: rgba(255,255,255,0.05); border-radius: 3px;
-  animation: splashFadeUp 0.8s 0.4s var(--transition) both;
+  width: 80px; height: 1px; position: relative; overflow: hidden;
+  background: rgba(255,255,255,0.05);
 }
 .splash-wave-inner {
   position: absolute; left: -100%; top: 0; width: 100%; height: 100%;
-  background: linear-gradient(90deg, transparent, var(--champagne), var(--wave), transparent);
-  animation: splashWave 1.4s 0.3s ease-in-out forwards;
+  background: linear-gradient(90deg, transparent, var(--champagne-lt), var(--champagne), transparent);
+  animation: splashWave 1.6s ease-in-out forwards;
 }
 @keyframes splashWave {
   0%   { left: -100%; }
@@ -943,29 +1033,161 @@ footer {
   .hero-title .line2 { padding-left: 1.5rem; }
   .section-title .pull { padding-left: 2rem; }
 }
+
+/* ── MOBILE PHONE FIXES (≤ 480px) ── */
+@media (max-width: 480px) {
+  html, body { overflow-x: hidden; width: 100%; }
+
+  /* NAV */
+  nav, nav.scrolled { padding: 0.9rem 1.2rem; }
+  .nav-logo .logo-main { font-size: 1rem; letter-spacing: 0.04em; }
+  .nav-logo .logo-sub { display: none; }
+  .hamburger span { width: 24px; }
+  .mobile-nav { gap: 1.8rem; }
+  .mobile-nav a { font-size: 2rem; }
+  .nav-btn { padding: 0.5rem 1.1rem; font-size: 0.62rem; }
+
+  /* HERO */
+  .hero-content { padding: 0 1.3rem 4rem; max-width: 100%; }
+  .hero-tag { font-size: 0.58rem; gap: 0.6rem; margin-bottom: 1.2rem; }
+  .hero-tag::before { width: 26px; }
+  .hero-title { font-size: 2.4rem; line-height: 1.12; margin-bottom: 1.2rem; }
+  .hero-title .line2 { padding-left: 0.8rem; }
+  .hero-sub { font-size: 0.88rem; max-width: 100%; margin-bottom: 2rem; line-height: 1.7; }
+  .hero-btns { gap: 0.8rem; }
+  .btn-primary, .btn-outline { padding: 0.85rem 1.6rem; font-size: 0.65rem; flex: 1 1 auto; text-align: center; }
+  .hero-counter { right: 1.3rem; bottom: 1.6rem; }
+  .hero-dot { width: 14px; }
+  .hero-dot.active { width: 26px; }
+
+  /* STATS */
+  .stats-strip-inner { width: 100%; }
+  .stat-item { padding: 1.4rem 1rem; flex: 1 1 50%; border-right: none; border-bottom: 1px solid rgba(212,175,110,0.08); }
+  .stat-item:nth-child(odd) { border-right: 1px solid rgba(212,175,110,0.08); }
+  .stat-num { font-size: 1.9rem; margin-bottom: 0.3rem; }
+  .stat-label { font-size: 0.55rem; letter-spacing: 0.15em; }
+
+  /* MARQUEE */
+  .marquee-item { font-size: 0.85rem; padding: 0 1.6rem; }
+
+  /* SECTION HEADERS */
+  .featured, .services { padding: 4rem 1.3rem; }
+  .section-title { font-size: clamp(1.7rem, 8vw, 2.4rem); margin-bottom: 2.8rem; }
+  .section-title .pull { padding-left: 1rem; }
+  .section-label { font-size: 0.58rem; gap: 0.9rem; }
+  .section-label::before { width: 30px; }
+
+  /* FEATURED GRID */
+  .featured-grid { gap: 1rem; }
+  .feat-label { padding: 2rem 1.2rem 1.2rem; opacity: 1; background: linear-gradient(to top, rgba(8,8,8,0.95) 0%, transparent 100%); }
+  .feat-name { font-size: 1.1rem; }
+
+  /* SERVICES */
+  .service-item { grid-template-columns: auto 1fr; gap: 1rem; padding: 1.8rem 0; }
+  .service-price { grid-column: 2; padding-top: 0; }
+  .service-info h3 { font-size: 1.2rem; }
+  .services-desc { font-size: 0.9rem; }
+
+  /* GALLERY / FILMS / COLLECTIONS PAGES */
+  #gallery, #films, #about, #pricing, #book, #contact { padding-left: 1.3rem; padding-right: 1.3rem; padding-top: 5.5rem; }
+  .gallery-header { margin-bottom: 2.5rem; }
+  .filter-btn { padding: 0.45rem 1.1rem; font-size: 0.6rem; }
+  .masonry { column-gap: 10px; }
+  .photo-card { margin-bottom: 10px; }
+
+  .films-intro { font-size: 0.85rem; }
+  .film-title { font-size: 1.1rem; }
+  .film-modal { padding: 1rem; }
+  .film-modal-body { padding: 1.5rem; }
+  .film-modal-title { font-size: 1.2rem; }
+
+  /* ABOUT */
+  .about-hero-grid { gap: 2.5rem; margin-bottom: 4rem; }
+  .about-badge { left: 0.8rem; top: 1rem; width: 70px; height: 70px; padding: 0.8rem; }
+  .about-badge-num { font-size: 1.1rem; }
+  .about-badge-txt { font-size: 0.48rem; }
+  .about-img-accent { width: 48%; bottom: -1.4rem; right: -1rem; border-width: 4px; }
+  .about-headline { margin-bottom: 1.3rem; }
+  .about-body { font-size: 0.88rem; }
+  .signature { font-size: 1.5rem; margin: 1.8rem 0 1.5rem; }
+  .awards-row { gap: 1.4rem; margin-top: 2rem; }
+  .award-icon { font-size: 1.4rem; }
+  .award-label { font-size: 0.58rem; }
+
+  /* TESTIMONIALS */
+  .testimonials-section { padding: 4rem 1.3rem; }
+  .testi-card { padding: 1.8rem 1.5rem; }
+  .testi-quote-mark { font-size: 3.5rem; margin-bottom: 1rem; }
+
+  /* PRICING */
+  .pricing-card { padding: 2.2rem 1.6rem; }
+  .plan-amount { font-size: 2.6rem; }
+  .plan-name { font-size: 1.3rem; }
+
+  /* BOOK */
+  .book-layout { gap: 2rem; }
+  .booking-form { padding: 1.8rem 1.4rem; }
+  .book-tagline { font-size: 1.15rem; }
+
+  /* CONTACT */
+  .contact-wrap { margin-top: 2.5rem; }
+  .contact-layout { gap: 2.5rem; }
+  .social-pill.labeled { padding: 0.55rem 1.1rem 0.55rem 0.85rem; }
+  .social-pill.labeled .social-label { font-size: 0.65rem; }
+
+  /* LIGHTBOX */
+  .lightbox-close { top: 1rem; right: 1rem; width: 40px; height: 40px; font-size: 1rem; }
+  .lightbox-prev, .lightbox-next { width: 42px; height: 42px; font-size: 1rem; }
+  .lightbox-prev { left: 0.6rem; }
+  .lightbox-next { right: 0.6rem; }
+
+  /* FOOTER */
+  footer { padding: 3rem 1.3rem 1.8rem; }
+  .footer-tagline { max-width: 100%; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 0.8rem; }
+  .footer-bottom-links { gap: 1.2rem; flex-wrap: wrap; }
+
+  /* FLOATING BUTTONS */
+  .fab-whatsapp { width: 50px; height: 50px; font-size: 1.35rem; bottom: 1.2rem; right: 1.2rem; }
+  .fab-tooltip { display: none; }
+  .back-top { width: 40px; height: 40px; font-size: 1rem; bottom: 1.2rem; left: 1.2rem; }
+
+  /* SPLASH */
+  .splash-logo-photography { font-size: 0.58rem; letter-spacing: 0.45em; }
+  .splash-sub { font-size: 0.52rem; letter-spacing: 0.3em; text-align: center; padding: 0 1.5rem; }
+}
+
+/* ── ULTRA SMALL PHONES (≤ 380px) ── */
+@media (max-width: 380px) {
+  .hero-title { font-size: 2rem; }
+  .hero-btns { flex-direction: column; }
+  .btn-primary, .btn-outline { width: 100%; }
+  .stat-item { flex: 1 1 100%; border-right: none !important; }
+  .about-badge { width: 60px; height: 60px; }
+  .plan-amount { font-size: 2.2rem; }
+}
 </style>
 </head>
 <body>
 
 <!-- SPLASH -->
 <div id="splash">
-  <div class="splash-logo-wrap">
-    <div class="splash-mark">
-      <span class="splash-initial">J</span>
-      <span class="splash-name">Harper</span>
+  <div class="splash-logo">
+    <div class="splash-logo-wordmark">
+      <span class="splash-word-kiwi">Kiwi</span><span class="splash-word-gold">gold</span>
     </div>
-    <div class="splash-line2">Photography Atelier</div>
+    <div class="splash-logo-divider"><span class="splash-logo-divider-dot"></span></div>
+    <div class="splash-logo-photography">Photography</div>
   </div>
-  <div class="splash-rule"></div>
+  <div class="splash-sub">Corporate · Weddings · Portraits · Accra, Ghana</div>
   <div class="splash-wave"><div class="splash-wave-inner"></div></div>
-  <div class="splash-sub">Photography · Portraits · Street · Atlanta, GA</div>
 </div>
 
 <!-- PAGE TRANSITION -->
 <div id="pageTransition"></div>
 
 <!-- FLOATING WHATSAPP -->
-<a class="fab-whatsapp" href="https://wa.me/14045550187" target="_blank" title="Chat on WhatsApp">
+<a class="fab-whatsapp" href="https://wa.me/233275021123" target="_blank" title="Chat on WhatsApp">
   <span class="fab-tooltip">Chat with us</span>
   💬
 </a>
@@ -975,12 +1197,19 @@ footer {
 
 <!-- CURSOR -->
 
+
 <!-- NAV -->
 <nav id="mainNav">
-  <a class="nav-logo" href="#" onclick="showPage('home')"><span class="logo-main"><span class="logo-initial">J</span><span class="logo-name">Harper</span></span><span class="logo-sub">Photography · Videography · Drone</span></a>
+  <a class="nav-logo" href="#" onclick="showPage('home')">
+    <span class="logo-text">
+      <span class="logo-main"><span class="logo-kiwi">Kiwi</span><span class="logo-gold">gold</span></span>
+      <span class="logo-sub">Photography &nbsp;·&nbsp; Accra, Ghana</span>
+    </span>
+  </a>
   <ul class="nav-center">
     <li><a href="#" onclick="showPage('home')" data-page="home" class="active">Home</a></li>
     <li><a href="#" onclick="showPage('gallery')" data-page="gallery">Gallery</a></li>
+    <li><a href="#" onclick="showPage('films')" data-page="films">Films</a></li>
     <li><a href="#" onclick="showPage('about')" data-page="about">About</a></li>
     <li><a href="#" onclick="showPage('pricing')" data-page="pricing">Pricing</a></li>
     <li><a href="#" onclick="showPage('contact')" data-page="contact">Contact</a></li>
@@ -997,6 +1226,7 @@ footer {
 <div class="mobile-nav" id="mobileNav">
   <a href="#" onclick="showPage('home');toggleMobile()">Home</a>
   <a href="#" onclick="showPage('gallery');toggleMobile()">Gallery</a>
+  <a href="#" onclick="showPage('films');toggleMobile()">Films</a>
   <a href="#" onclick="showPage('about');toggleMobile()">About</a>
   <a href="#" onclick="showPage('pricing');toggleMobile()">Pricing</a>
   <a href="#" onclick="showPage('book');toggleMobile()">Book a Session</a>
@@ -1019,14 +1249,14 @@ footer {
     <div class="hero-noise"></div>
 
     <div class="hero-content">
-      <p class="hero-tag">Photography &amp; Videography &nbsp;·&nbsp; Atlanta, GA</p>
+      <p class="hero-tag">Corporate · Weddings · Portraits &nbsp;·&nbsp; Accra, Ghana</p>
       <h1 class="hero-title">
-        Where Vision<br>
-        <em class="line2">Becomes Story</em>
+        Every Moment,<br>
+        <em class="line2">Beautifully Told</em>
       </h1>
-      <p class="hero-sub">We capture weddings, events, brands and portraits through the lens of a photographer, videographer & drone pilot — delivering timeless memories from Atlanta to the world.</p>
+      <p class="hero-sub">Kiwigold Photography captures corporate events, weddings, birthdays and portraits with the same quiet elegance and intentional eye — every frame crafted to last.</p>
       <div class="hero-btns">
-        <a class="btn-primary" href="#" onclick="showPage('book')">Reserve Your Session</a>
+        <a class="btn-primary" href="#" onclick="showPage('book')">Reserve Your Date</a>
         <a class="btn-outline" href="#" onclick="showPage('gallery')">Explore Gallery</a>
       </div>
     </div>
@@ -1052,29 +1282,27 @@ footer {
   <!-- STATS STRIP -->
   <div class="stats-strip">
     <div class="stats-strip-inner">
-      <div class="stat-item"><span class="stat-num" data-count="185">0</span><span class="stat-label">Projects Delivered</span></div>
-      <div class="stat-item"><span class="stat-num" data-count="5">0</span><span class="stat-label">Years of Excellence</span></div>
-      <div class="stat-item"><span class="stat-num" data-count="17">0</span><span class="stat-label">K+ Followers</span></div>
-      <div class="stat-item"><span class="stat-num" data-count="98">0</span><span class="stat-label">% Client Satisfaction</span></div>
+      <div class="stat-item"><span class="stat-num" data-count="1489" data-suffix="+">0</span><span class="stat-label">Moments Captured</span></div>
+      <div class="stat-item"><span class="stat-num" data-count="5" data-suffix="+">0</span><span class="stat-label">Years of Excellence</span></div>
+      <div class="stat-item"><span class="stat-num" data-count="23" data-suffix="K+">0</span><span class="stat-label">Followers</span></div>
+      <div class="stat-item"><span class="stat-num" data-count="98" data-suffix="%">0</span><span class="stat-label">Client Satisfaction</span></div>
     </div>
   </div>
 
   <!-- MARQUEE -->
   <div class="marquee-section">
     <div class="marquee-track">
+      <span class="marquee-item">Corporate Events <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Weddings & Birthdays <span class="marquee-dot">✦</span></span>
       <span class="marquee-item">Portrait Sessions <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Bridal & Wedding Films <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Event Videography <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Drone Cinematics <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Brand & Product Shoots <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Graphic Design <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Photo Manipulation <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Cinematic Videography <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Engagement Sessions <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Candid Moments <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Corporate Events <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Weddings & Birthdays <span class="marquee-dot">✦</span></span>
       <span class="marquee-item">Portrait Sessions <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Bridal & Wedding Films <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Event Videography <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Drone Cinematics <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Fine Art Prints <span class="marquee-dot">✦</span></span>
-      <span class="marquee-item">Family Stories <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Cinematic Videography <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Engagement Sessions <span class="marquee-dot">✦</span></span>
     </div>
   </div>
 
@@ -1087,25 +1315,25 @@ footer {
     </h2>
 
     <div class="featured-grid reveal reveal-delay-2">
-      <div class="feat-main tilt-3d">
-        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=900&q=85" alt="Bridal Portrait" loading="lazy"/>
+      <div class="feat-main">
+        <img src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360751/WhatsApp_Image_2026-06-25_at_3.14.30_AM_5_ob7uzr.jpg" alt="Wedding" loading="lazy"/>
         <div class="feat-label">
           <div class="feat-cat">Wedding</div>
-          <div class="feat-name">Eternal Vows, Kojo & Ama</div>
+          <div class="feat-name">Eternal Vows, Enuonyam + Tuffour</div>
         </div>
       </div>
-      <div class="feat-side tilt-3d">
-        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&q=85" alt="Fashion" loading="lazy"/>
+      <div class="feat-side">
+        <img src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360759/IMG_9466.JPG_rrtwmy.jpg" alt="Corporate Event" loading="lazy"/>
         <div class="feat-label">
-          <div class="feat-cat">Fashion Editorial</div>
-          <div class="feat-name">Silk & Shadow Collection</div>
+          <div class="feat-cat">Corporate</div>
+          <div class="feat-name">NSPPD</div>
         </div>
       </div>
-      <div class="feat-side tilt-3d">
-        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=700&q=85" alt="Portrait" loading="lazy"/>
+      <div class="feat-side">
+        <img src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782361245/WhatsApp_Image_2026-06-25_at_3.30.37_AM_1_ttrssx.jpg" alt="Portrait" loading="lazy"/>
         <div class="feat-label">
           <div class="feat-cat">Portrait</div>
-          <div class="feat-name">Strength & Grace Series</div>
+          <div class="feat-name">Strength & Grace Story</div>
         </div>
       </div>
     </div>
@@ -1120,7 +1348,7 @@ footer {
           Every Frame,
           <em>Intentional</em>
         </h2>
-        <p class="services-desc reveal reveal-delay-2">Each session is a collaborative experience — we listen to your vision, curate the light, and craft images that carry emotion long after the moment has passed.</p>
+        <p class="services-desc reveal reveal-delay-2">Whether it's a boardroom, a wedding aisle, or a birthday celebration — we listen to your vision, curate the light, and craft images and films that carry the moment long after it has passed.</p>
         <div class="services-cta reveal reveal-delay-3">
           <a class="btn-primary" href="#" onclick="showPage('book')">Start a Conversation</a>
         </div>
@@ -1130,34 +1358,34 @@ footer {
         <div class="service-item reveal">
           <span class="service-num">01</span>
           <div class="service-info">
-            <h3>Photography</h3>
-            <p>Portraits, weddings, events and brands — captured in their most authentic, powerful form. Studio or on-location anywhere in the US.</p>
+            <h3>Corporate Events</h3>
+            <p>Conferences, launches, summits and brand activations — documented with a sharp, professional eye for use across your marketing and PR.</p>
           </div>
-          <span class="service-price">From $800</span>
+          <span class="service-price">From GH₵ 1,000</span>
         </div>
         <div class="service-item reveal reveal-delay-1">
           <span class="service-num">02</span>
           <div class="service-info">
-            <h3>Videography & Wedding Films</h3>
-            <p>Full-day cinematic coverage of your ceremony and reception, edited into a film that tells your love story for generations.</p>
+            <h3>Weddings & Engagements</h3>
+            <p>Full coverage of ceremonies, receptions and celebrations — every laugh, toast and quiet moment in between, delivered as a curated gallery.</p>
           </div>
-          <span class="service-price">From $4,500</span>
+          <span class="service-price">From GH₵ 4,500</span>
         </div>
         <div class="service-item reveal reveal-delay-2">
           <span class="service-num">03</span>
           <div class="service-info">
-            <h3>Drone Cinematics</h3>
-            <p>Breathtaking aerial shots for weddings, events, real estate and brands. Licensed drone pilot covering major U.S. cities.</p>
+            <h3>Portrait Sessions</h3>
+            <p>Studio or location portraits for individuals, couples and families — relaxed direction, polished retouching, timeless results.</p>
           </div>
-          <span class="service-price">From $1,800</span>
+          <span class="service-price">From GH₵ 1,500</span>
         </div>
         <div class="service-item reveal reveal-delay-3">
           <span class="service-num">04</span>
           <div class="service-info">
-            <h3>Brand & Corporate Content</h3>
-            <p>Product shoots, executive headshots, event photography and video content that elevates your brand presence in the market.</p>
+            <h3>Videography</h3>
+            <p>Cinematic highlight reels and event films, beautifully edited to relive the day forever. See our videography page <a href="https://www.instagram.com/play_est" target="_blank" style="color:var(--champagne); text-decoration:none;">@play_est</a>.</p>
           </div>
-          <span class="service-price">From $1,500</span>
+          <span class="service-price">From GH₵ 3,500</span>
         </div>
       </div>
     </div>
@@ -1173,36 +1401,36 @@ footer {
         <div class="testi-card reveal">
           <span class="testi-quote-mark">"</span>
           <div class="testi-stars">★★★★★</div>
-          <p class="testi-text">Working with JHARPER PHOTOGRAPHY was an unforgettable experience. They captured every tender moment of our wedding — the drone shots alone left our guests speechless.</p>
+          <p class="testi-text">Kiwigold Photography covered our company's annual summit and the quality blew us away. Professional, fast turnaround, and the photos elevated our entire brand presence.</p>
           <div class="testi-author">
-            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80&fit=crop&crop=face" class="testi-avatar" alt=""/>
+            <img src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782264977/8F5A0124_obhoyk.jpg" class="testi-avatar" alt=""/>
             <div>
-              <div class="testi-name">Abena & Kwame Asante</div>
-              <div class="testi-role">Wedding Clients</div>
+              <div class="testi-name">Selasi Mensah</div>
+              <div class="testi-role">Corporate Client</div>
             </div>
           </div>
         </div>
         <div class="testi-card reveal reveal-delay-1">
           <span class="testi-quote-mark">"</span>
           <div class="testi-stars">★★★★★</div>
-          <p class="testi-text">The portrait session exceeded every expectation. The images feel like fine art — my team and I use them everywhere. Worth every penny.</p>
+          <p class="testi-text">The portrait session exceeded every expectation. The images feel like fine art — my family and I use them everywhere. Worth every pesewa.</p>
           <div class="testi-author">
-            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80&fit=crop&crop=face" class="testi-avatar" alt=""/>
+            <img src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782264972/_A9A6211_g4odfd.jpg" class="testi-avatar" alt=""/>
             <div>
               <div class="testi-name">Kofi Mensah</div>
-              <div class="testi-role">CEO, Mensah Group</div>
+              <div class="testi-role">Portrait Client</div>
             </div>
           </div>
         </div>
         <div class="testi-card reveal reveal-delay-2">
           <span class="testi-quote-mark">"</span>
           <div class="testi-stars">★★★★★</div>
-          <p class="testi-text">Our fashion campaign images were stunning. The creative direction and lighting artistry placed our brand in a completely new league.</p>
+          <p class="testi-text">Working with Kiwigold Photography for our wedding was the most beautiful experience. They captured every tender moment in a way we couldn't have imagined possible.</p>
           <div class="testi-author">
-            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=100&q=80&fit=crop&crop=face" class="testi-avatar" alt=""/>
+            <img src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782221631/_A9A0746t_dexmjk.jpg" class="testi-avatar" alt=""/>
             <div>
-              <div class="testi-name">Efua Darko</div>
-              <div class="testi-role">Creative Director, Kente Collective</div>
+              <div class="testi-name">Abena & Kwame Asante</div>
+              <div class="testi-role">Wedding Clients</div>
             </div>
           </div>
         </div>
@@ -1214,19 +1442,29 @@ footer {
 
 <!-- ══ GALLERY ══ -->
 <section id="gallery">
-  <div class="gallery-header reveal">
+ <div class="gallery-header reveal">
     <div class="section-label" style="justify-content:center">Our Portfolio</div>
     <h2 class="section-title" style="text-align:center; margin-bottom:0">The <em>Gallery</em></h2>
     <div class="gallery-filters">
       <button class="filter-btn active" onclick="filterGallery('all', this)">All</button>
-      <button class="filter-btn" onclick="filterGallery('portraits', this)">Portraits</button>
+      <button class="filter-btn" onclick="filterGallery('corporate', this)">Corporate</button>
       <button class="filter-btn" onclick="filterGallery('weddings', this)">Weddings</button>
-      <button class="filter-btn" onclick="filterGallery('events', this)">Events</button>
-      <button class="filter-btn" onclick="filterGallery('videos', this)">🎬 Videos</button>
-      <button class="filter-btn" onclick="filterGallery('corporate', this)">Brands</button>
+      <button class="filter-btn" onclick="filterGallery('portrait', this)">Portrait</button>
+      <button class="filter-btn" onclick="filterGallery('moments', this)">Moments</button>
+      <button class="filter-btn" onclick="filterGallery('engagement', this)">Engagement</button>
     </div>
   </div>
   <div class="masonry" id="galleryGrid"></div>
+</section>
+
+<!-- ══ FILMS ══ -->
+<section id="films">
+  <div class="gallery-header reveal">
+    <div class="section-label" style="justify-content:center">Films & Videography</div>
+    <h2 class="section-title" style="text-align:center; margin-bottom:0">Stories in <em>Motion</em></h2>
+    <p class="films-intro">Beyond the still frame — cinematic highlight reels and event films that let you relive the laughter, the toasts and the moments worth remembering, again and again. See more on our videography page <a href="https://www.instagram.com/play_est" target="_blank" style="color:var(--champagne); text-decoration:none;">@play_est</a>.</p>
+  </div>
+  <div class="films-grid" id="filmsGrid"></div>
 </section>
 
 <!-- ══ ABOUT ══ -->
@@ -1234,8 +1472,8 @@ footer {
   <div class="about-wrap">
     <div class="about-hero-grid">
       <div class="about-img-wrap reveal">
-        <img class="about-img-main" src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&q=85" alt="Photographer at work"/>
-        <img class="about-img-accent" src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80" alt="Camera detail"/>
+        <img class="about-img-main" src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360747/IMG_8256.JPG_bscjau.jpg" alt="Photographer at work"/>
+        <img class="about-img-accent" src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360751/IMG_5346.JPG_aktm4d.jpg" alt="Camera detail"/>
         <div class="about-badge">
           <div class="about-badge-num">7+</div>
           <div class="about-badge-txt">Years</div>
@@ -1243,15 +1481,15 @@ footer {
       </div>
       <div class="about-text">
         <div class="section-label reveal">Our Story</div>
-        <h2 class="about-headline reveal reveal-delay-1">Every frame<br><em>tells a story</em><br>worth keeping</h2>
-        <p class="about-body reveal reveal-delay-2">JHARPER PHOTOGRAPHY was built on a belief that every moment — a wedding ceremony, a brand launch, a quiet portrait — deserves to be immortalised with intention and craft. We bring together photography, videography, and drone piloting under one creative vision.</p>
-        <p class="about-body reveal reveal-delay-2">Based in Atlanta since 2019, we have grown into one of the most trusted visual media studios in the US, serving couples, brands, and public figures across weddings, events, and commercial campaigns.</p>
-        <div class="signature reveal reveal-delay-3">— J. Harper</div>
-        <p style="font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--text-dim)" class="reveal reveal-delay-3">Founder · Photographer · Videographer · Drone Pilot</p>
+        <h2 class="about-headline reveal reveal-delay-1">Art lives in the<br><em>space between</em><br>breaths</h2>
+        <p class="about-body reveal reveal-delay-2">Kiwigold Photography was born from a belief that photography is not merely documentation — it is translation. We translate love, identity, and devotion into visual language that outlives the moment.</p>
+        <p class="about-body reveal reveal-delay-2">Specialising in corporate events, weddings, birthdays and portraits — with a dedicated videography page <a href="https://www.instagram.com/play_est" target="_blank" style="color:var(--champagne); text-decoration:none;">@play_est</a> for film coverage — we work with individuals and brands who want their story told with elegance and emotion. Based in Accra, Ghana, and open to enquiries by DM.</p>
+        <div class="signature reveal reveal-delay-3">— Kiwigold Photography</div>
+        <p style="font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--text-dim)" class="reveal reveal-delay-3">Founder & Lead Photographer</p>
         <div class="awards-row reveal reveal-delay-3">
-          <div class="award-item"><span class="award-icon">🎥</span><div class="award-label">Licensed Drone Pilot</div></div>
-          <div class="award-item"><span class="award-icon">📷</span><div class="award-label">17.1K Instagram Followers</div></div>
-          <div class="award-item"><span class="award-icon">💍</span><div class="award-label">Wedding Content Creator</div></div>
+          <div class="award-item"><span class="award-icon">📸</span><div class="award-label">1,489+ Posts Shared</div></div>
+          <div class="award-item"><span class="award-icon">✦</span><div class="award-label">23K+ Followers</div></div>
+          <div class="award-item"><span class="award-icon">📍</span><div class="award-label">Accra, Ghana</div></div>
         </div>
       </div>
     </div>
@@ -1263,68 +1501,145 @@ footer {
   <div style="max-width:1100px; margin:0 auto;">
     <div class="section-label reveal">Transparent Pricing</div>
     <h2 class="section-title reveal reveal-delay-1">Choose Your <em>Experience</em></h2>
-    <div class="pricing-grid">
-      <div class="pricing-card reveal tilt-3d">
-        <span class="plan-icon">🌿</span>
-        <div class="plan-name">Essentials</div>
-        <div class="plan-tagline">Perfect for personal portraits & headshots</div>
-        <div class="plan-price">
-          <span class="plan-currency">$</span>
-          <span class="plan-amount">800</span>
-          <span class="plan-unit">/ session</span>
-        </div>
-        <div class="plan-divider"></div>
-        <ul class="plan-features">
-          <li class="plan-feature"><span class="check">✦</span> 2-hour studio session</li>
-          <li class="plan-feature"><span class="check">✦</span> 1 outfit / look</li>
-          <li class="plan-feature"><span class="check">✦</span> 20 edited digital images</li>
-          <li class="plan-feature"><span class="check">✦</span> Online gallery delivery</li>
-          <li class="plan-feature"><span class="cross">—</span> <span style="opacity:0.4">Location shoot</span></li>
-          <li class="plan-feature"><span class="cross">—</span> <span style="opacity:0.4">Print products</span></li>
-        </ul>
-        <a class="btn-outline" style="display:block; text-align:center; border-color:rgba(212,175,110,0.3); color:var(--champagne);" href="#" onclick="showPage('book')">Book Now</a>
-      </div>
+    <p class="pricing-topnote reveal">All prices listed are <em>per single person</em>, unless otherwise stated.</p>
 
-      <div class="pricing-card featured-plan reveal reveal-delay-1 tilt-3d">
-        <div class="plan-badge">Most Popular</div>
-        <span class="plan-icon">✨</span>
-        <div class="plan-name">Signature</div>
-        <div class="plan-tagline">Our most sought-after experience</div>
-        <div class="plan-price">
-          <span class="plan-currency">$</span>
-          <span class="plan-amount">2,200</span>
-          <span class="plan-unit">/ session</span>
+    <div class="pricing-grid">
+
+      <div class="pricing-card featured-plan reveal">
+        <div class="plan-badge">Most Booked</div>
+        <span class="plan-icon">🎂</span>
+        <div class="plan-name">Birthday Shoot</div>
+        <div class="plan-tagline">2 outfits · 20 edited images, 6 highly edited</div>
+        <div class="plan-price-dual">
+          <div class="price-option">
+            <span class="price-option-label">In Studio</span>
+            <span class="price-option-value"><span class="cur">GH₵</span>1,000</span>
+          </div>
+          <div class="price-option">
+            <span class="price-option-label">Outdoor / Off-Studio</span>
+            <span class="price-option-value"><span class="cur">GH₵</span>1,500</span>
+          </div>
         </div>
+        <div class="plan-extra-tag">✦ Extra outfit: GH₵150 each</div>
         <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li class="plan-feature"><span class="check">✦</span> Full-day session (8 hours)</li>
-          <li class="plan-feature"><span class="check">✦</span> Multiple looks / locations</li>
-          <li class="plan-feature"><span class="check">✦</span> 60 fully edited images</li>
-          <li class="plan-feature"><span class="check">✦</span> Online gallery + USB</li>
-          <li class="plan-feature"><span class="check">✦</span> Styling consultation</li>
-          <li class="plan-feature"><span class="check">✦</span> 1 fine-art print included</li>
+          <li class="plan-feature"><span class="check">✦</span> 2 outfit changes</li>
+          <li class="plan-feature"><span class="check">✦</span> 20 edited photos (6 highly edited)</li>
+          <li class="plan-feature"><span class="check">✦</span> 10 working days delivery</li>
         </ul>
         <a class="btn-primary" style="display:block; text-align:center;" href="#" onclick="showPage('book')">Book Now</a>
       </div>
 
-      <div class="pricing-card reveal reveal-delay-2 tilt-3d">
-        <span class="plan-icon">👑</span>
-        <div class="plan-name">Bespoke</div>
-        <div class="plan-tagline">Entirely tailored to your vision</div>
+      <div class="pricing-card reveal reveal-delay-1">
+        <span class="plan-icon">👪</span>
+        <div class="plan-name">Family Session</div>
+        <div class="plan-tagline">Group of 3–5 people</div>
         <div class="plan-price">
-          <span class="plan-currency">$</span>
-          <span class="plan-amount" style="font-size:2rem; padding-top:0.8rem">Custom</span>
+          <span class="plan-currency">GH₵</span>
+          <span class="plan-amount">2,000</span>
         </div>
         <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li class="plan-feature"><span class="check">✦</span> Unlimited session time</li>
-          <li class="plan-feature"><span class="check">✦</span> Full creative direction</li>
-          <li class="plan-feature"><span class="check">✦</span> Unlimited edited images</li>
-          <li class="plan-feature"><span class="check">✦</span> Luxury album + prints</li>
-          <li class="plan-feature"><span class="check">✦</span> Dedicated project manager</li>
-          <li class="plan-feature"><span class="check">✦</span> International travel available</li>
+          <li class="plan-feature"><span class="check">✦</span> Group of 3 – 5 people</li>
+          <li class="plan-feature"><span class="check">✦</span> One outfit change</li>
+          <li class="plan-feature"><span class="check">✦</span> 10 working days delivery</li>
         </ul>
-        <a class="btn-outline" style="display:block; text-align:center; border-color:rgba(212,175,110,0.3); color:var(--champagne);" href="#" onclick="showPage('contact')">Contact Us</a>
+        <a class="btn-outline" style="display:block; text-align:center; border-color:rgba(212,175,110,0.3); color:var(--champagne);" href="#" onclick="showPage('book')">Book Now</a>
+      </div>
+
+      <div class="pricing-card reveal reveal-delay-2">
+        <span class="plan-icon">🤰</span>
+        <div class="plan-name">Maternity</div>
+        <div class="plan-tagline">Celebrating the glow</div>
+        <div class="plan-price">
+          <span class="plan-currency">GH₵</span>
+          <span class="plan-amount">2,000</span>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="plan-feature"><span class="check">✦</span> Full maternity session</li>
+          <li class="plan-feature"><span class="check">✦</span> Professionally edited gallery</li>
+          <li class="plan-feature"><span class="check">✦</span> 10 working days delivery</li>
+        </ul>
+        <a class="btn-outline" style="display:block; text-align:center; border-color:rgba(212,175,110,0.3); color:var(--champagne);" href="#" onclick="showPage('book')">Book Now</a>
+      </div>
+
+      <div class="pricing-card reveal">
+        <span class="plan-icon">🧸</span>
+        <div class="plan-name">Babies & Kids</div>
+        <div class="plan-tagline">Babies, toddlers, kids & young adults</div>
+        <div class="plan-price">
+          <span class="plan-currency">GH₵</span>
+          <span class="plan-amount">1,500</span>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="plan-feature"><span class="check">✦</span> Babies, toddlers & kids</li>
+          <li class="plan-feature"><span class="check">✦</span> Young adult sessions</li>
+          <li class="plan-feature"><span class="check">✦</span> 10 working days delivery</li>
+        </ul>
+        <a class="btn-outline" style="display:block; text-align:center; border-color:rgba(212,175,110,0.3); color:var(--champagne);" href="#" onclick="showPage('book')">Book Now</a>
+      </div>
+
+      <div class="pricing-card reveal reveal-delay-1">
+        <span class="plan-icon">💼</span>
+        <div class="plan-name">Business & Corporate</div>
+        <div class="plan-tagline">Polished, professional looks</div>
+        <div class="plan-price">
+          <span class="plan-currency">GH₵</span>
+          <span class="plan-amount">1,500</span>
+        </div>
+        <div class="plan-extra-tag">✦ Extra outfit: GH₵300 each</div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="plan-feature"><span class="check">✦</span> Corporate headshot look</li>
+          <li class="plan-feature"><span class="check">✦</span> Professionally edited gallery</li>
+          <li class="plan-feature"><span class="check">✦</span> 10 working days delivery</li>
+        </ul>
+        <a class="btn-outline" style="display:block; text-align:center; border-color:rgba(212,175,110,0.3); color:var(--champagne);" href="#" onclick="showPage('book')">Book Now</a>
+      </div>
+
+      <div class="pricing-card reveal reveal-delay-2">
+        <span class="plan-icon">🧵</span>
+        <div class="plan-name">Kente Dressing</div>
+        <div class="plan-tagline">A celebration of heritage</div>
+        <div class="plan-price">
+          <span class="plan-currency">GH₵</span>
+          <span class="plan-amount">750</span>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="plan-feature"><span class="check">✦</span> Traditional Kente styling</li>
+          <li class="plan-feature"><span class="check">✦</span> Professionally edited gallery</li>
+          <li class="plan-feature"><span class="check">✦</span> 10 working days delivery</li>
+        </ul>
+        <a class="btn-outline" style="display:block; text-align:center; border-color:rgba(212,175,110,0.3); color:var(--champagne);" href="#" onclick="showPage('book')">Book Now</a>
+      </div>
+
+    </div>
+
+    <div class="pricing-notes reveal">
+      <div class="pricing-notes-title">Good to Know</div>
+      <div class="notes-grid">
+        <div class="note-item">
+          <span class="note-icon">⏱</span>
+          <p><strong>Standard delivery</strong> is 10 working days. Need it sooner? <strong>Express delivery</strong> (2–3 days) is available for an additional GH₵300.</p>
+        </div>
+        <div class="note-item">
+          <span class="note-icon">💳</span>
+          <p>A <strong>50% deposit</strong> is required to secure your date and time slot.</p>
+        </div>
+        <div class="note-item">
+          <span class="note-icon">🕒</span>
+          <p>Please arrive on time. Lateness of <strong>30 minutes or more</strong> attracts a GH₵50/hour fee, or your booking may be cancelled with the deposit forfeited.</p>
+        </div>
+        <div class="note-item">
+          <span class="note-icon">✦</span>
+          <p><strong>Last-minute cancellations</strong> will result in loss of the deposit paid.</p>
+        </div>
+      </div>
+      <div class="pricing-contact-line">
+        Thank you for choosing <span>KIWIGOLD PHOTOGRAPHY</span> — 0558264132
       </div>
     </div>
   </div>
@@ -1337,14 +1652,14 @@ footer {
     <h2 class="section-title reveal reveal-delay-1">Let's Create <em>Something Beautiful</em></h2>
     <div class="book-layout">
       <div class="book-sidebar reveal">
-        <img class="book-visual" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85" alt="Wedding"/>
+        <img class="book-visual" src="https://res.cloudinary.com/dsrigtvy4/image/upload/v1782392636/IMG_7564.JPG_1_ws30om.jpg" alt="Wedding"/>
         <p class="book-tagline">"Every great photograph begins with a single, courageous conversation."</p>
         <div class="book-meta">
           <div class="book-meta-item">
             <span class="book-meta-icon">📍</span>
             <div>
               <span class="book-meta-label">Studio Location</span>
-              <span class="book-meta-val">Old Fourth Ward, Atlanta, GA</span>
+              <span class="book-meta-val">Accra, Ghana</span>
             </div>
           </div>
           <div class="book-meta-item">
@@ -1381,22 +1696,19 @@ footer {
         </div>
         <div class="form-group">
           <label class="form-label">Phone / WhatsApp</label>
-          <input type="tel" class="form-input" placeholder="+1 (404) 000-0000" id="bkPhone"/>
+          <input type="tel" class="form-input" placeholder="+233 27 502 1123" id="bkPhone"/>
         </div>
         <div class="form-row">
           <div class="form-group">
             <label class="form-label">Session Type</label>
             <select class="form-input" id="bkType">
               <option value="">Select a service…</option>
-              <option>Portrait Photography</option>
-              <option>Wedding Photography</option>
-              <option>Wedding Videography</option>
-              <option>Wedding Photo + Video Package</option>
-              <option>Event Photography</option>
-              <option>Event Videography</option>
-              <option>Drone / Aerial Coverage</option>
-              <option>Brand & Product Shoot</option>
-              <option>Custom / Bespoke Package</option>
+              <option>Corporate Event</option>
+              <option>Wedding</option>
+              <option>Birthday</option>
+              <option>Portrait Session</option>
+              <option>Videography</option>
+              <option>Bespoke / Custom</option>
             </select>
           </div>
           <div class="form-group">
@@ -1411,7 +1723,7 @@ footer {
         <a class="whatsapp-btn" id="whatsappLink" href="#" onclick="sendWhatsApp(event)">
           <span>💬</span> Send via WhatsApp
         </a>
-        <button class="btn-primary" style="width:100%; margin-top:1rem; font-family:'Jost',sans-serif; padding:1rem;" onclick="submitBooking()">Submit Enquiry</button>
+       <!--<button class="btn-primary" style="width:100%; margin-top:1rem; font-family:'Jost',sans-serif; padding:1rem;" onclick="submitBooking()">Submit Enquiry</button-->
       </div>
     </div>
   </div>
@@ -1426,43 +1738,19 @@ footer {
       <div class="contact-info">
         <div class="contact-block reveal">
           <span class="contact-block-label">📍 Studio Address</span>
-          <div class="contact-block-val">Atlanta, Georgia<br>United States</div>
+          <div class="contact-block-val">Accra, Ghana</div>
         </div>
         <div class="contact-block reveal reveal-delay-1">
           <span class="contact-block-label">📞 Phone & WhatsApp</span>
-          <div class="contact-block-val"><a href="tel:+14045550187">+1 (404) 555-0187</a></div>
+          <div class="contact-block-val"><a href="tel:+233275021123">+233 27 502 1123</a></div>
         </div>
         <div class="contact-block reveal reveal-delay-1">
           <span class="contact-block-label">📧 Email</span>
-          <div class="contact-block-val"><a href="mailto:shotbyjhar@gmail.com">shotbyjhar@gmail.com</a></div>
+          <div class="contact-block-val"><a href="mailto:kiwi.goldservices@gmail.com">kiwi.goldservices@gmail.com</a></div>
         </div>
         <div class="contact-block reveal reveal-delay-2">
           <span class="contact-block-label">🕐 Studio Hours</span>
           <div class="contact-block-val">Monday – Friday: 9am – 6pm<br>Saturday: 9am – 4pm<br>Sunday: By appointment</div>
-        </div>
-        <div class="reveal reveal-delay-3">
-          <span class="contact-block-label">Follow Us</span>
-          <div class="social-row">
-            <a class="social-btn social-btn--pill" href="https://www.instagram.com/shotbyjhar_" target="_blank" aria-label="Instagram">
-              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
-              <span>Instagram</span>
-            </a>
-            <a class="social-btn social-btn--pill" href="#" aria-label="Facebook">
-              <svg viewBox="0 0 24 24"><path d="M15 8.5h-2a1.5 1.5 0 0 0-1.5 1.5v2h3.4l-.5 3h-2.9v7"/><path d="M9.5 12H13"/><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z"/></svg>
-              <span>Facebook</span>
-            </a>
-            <a class="social-btn social-btn--pill" href="#" aria-label="YouTube">
-              <svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="M10.5 9.5v5l4.3-2.5-4.3-2.5Z" fill="currentColor" stroke="none"/></svg>
-              <span>YouTube</span>
-            </a>
-            <a class="social-btn social-btn--pill" href="#" aria-label="TikTok">
-              <svg viewBox="0 0 24 24"><path d="M14.5 3v10.6a3.1 3.1 0 1 1-2.5-3.05"/><path d="M14.5 3c.4 2.4 2.1 4.1 4.5 4.4"/></svg>
-              <span>TikTok</span>
-            </a>
-          </div>
-        </div>
-        <div class="contact-map-placeholder reveal">
-          📍 Old Fourth Ward, Atlanta
         </div>
       </div>
 
@@ -1485,20 +1773,19 @@ footer {
   <div class="footer-inner">
     <div class="footer-top">
       <div class="footer-brand">
-        <a class="nav-logo" href="#" onclick="showPage('home')"><span class="logo-main"><span class="logo-initial">J</span><span class="logo-name">Harper</span></span><span class="logo-sub">Photography · Videography · Drone</span></a>
-        <p class="footer-tagline">Photography, videography & drone services based in Atlanta, GA. Weddings · Events · Brands · Portraits — DM for bookings.</p>
+        <a class="nav-logo" href="#" onclick="showPage('home')">
+          <span class="logo-text">
+            <span class="logo-main"><span class="logo-kiwi">Kiwi</span><span class="logo-gold">gold</span></span>
+            <span class="logo-sub">Photography &nbsp;·&nbsp; Accra, Ghana</span>
+          </span>
+        </a>
+        <p class="footer-tagline">A Ghana-based photography & videography studio covering corporate events, weddings, birthdays and portraits — every frame crafted with intention.</p>
         <div class="social-row">
-          <a class="social-btn" href="https://www.instagram.com/shotbyjhar_" target="_blank" aria-label="Instagram">
-            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+          <a class="social-pill" href="https://www.instagram.com/kiwigoldphotography" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor"/></svg>
           </a>
-          <a class="social-btn" href="#" aria-label="Facebook">
-            <svg viewBox="0 0 24 24"><path d="M15 8.5h-2a1.5 1.5 0 0 0-1.5 1.5v2h3.4l-.5 3h-2.9v7"/><path d="M9.5 12H13"/><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z"/></svg>
-          </a>
-          <a class="social-btn" href="#" aria-label="YouTube">
-            <svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="M10.5 9.5v5l4.3-2.5-4.3-2.5Z" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a class="social-btn" href="#" aria-label="TikTok">
-            <svg viewBox="0 0 24 24"><path d="M14.5 3v10.6a3.1 3.1 0 1 1-2.5-3.05"/><path d="M14.5 3c.4 2.4 2.1 4.1 4.5 4.4"/></svg>
+          <a class="social-pill" href="https://wa.me/233275021123" target="_blank" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.52 3.62 1.42 5.12L2 22l5.12-1.5a9.85 9.85 0 0 0 4.92 1.32c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 17.9c-1.6 0-3.1-.43-4.4-1.2l-.32-.19-3.27.96.96-3.18-.2-.32a7.9 7.9 0 0 1-1.27-4.06c0-4.39 3.57-7.96 7.96-7.96 4.39 0 7.96 3.57 7.96 7.96 0 4.4-3.57 7.99-7.96 7.99zm4.36-5.96c-.24-.12-1.41-.7-1.63-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.41-1.33-1.65-.14-.24-.01-.37.11-.49.12-.12.27-.31.4-.47.13-.16.18-.27.27-.45.09-.18.04-.33-.04-.45-.08-.12-.5-1.21-.69-1.66-.18-.43-.37-.37-.51-.38-.13-.01-.29-.01-.45-.01-.16 0-.41.06-.63.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34 1 2.5.13.16 1.71 2.61 4.15 3.55 2.07.8 2.49.65 2.94.6.45-.05 1.41-.58 1.61-1.13.2-.55.2-1.03.14-1.13-.06-.1-.22-.16-.46-.28z"/></svg>
           </a>
         </div>
       </div>
@@ -1507,6 +1794,7 @@ footer {
         <ul class="footer-nav">
           <li><a href="#" onclick="showPage('home')">Home</a></li>
           <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+          <li><a href="#" onclick="showPage('films')">Films</a></li>
           <li><a href="#" onclick="showPage('about')">About</a></li>
           <li><a href="#" onclick="showPage('pricing')">Pricing</a></li>
           <li><a href="#" onclick="showPage('contact')">Contact</a></li>
@@ -1515,24 +1803,23 @@ footer {
       <div>
         <div class="footer-heading">Services</div>
         <ul class="footer-nav">
-          <li><a href="#">Portrait Photography</a></li>
-          <li><a href="#">Wedding Coverage</a></li>
-          <li><a href="#">Event Videography</a></li>
-          <li><a href="#">Drone Cinematics</a></li>
-          <li><a href="#">Brand & Corporate</a></li>
+          <li><a href="#">Corporate Events</a></li>
+          <li><a href="#">Weddings & Birthdays</a></li>
+          <li><a href="#">Portrait Sessions</a></li>
+          <li><a href="#">Videography</a></li>
         </ul>
       </div>
       <div>
         <div class="footer-heading">Contact</div>
         <div style="font-size:0.85rem; color:var(--text-dim); line-height:1.9;">
-          Atlanta, GA<br><br>
-          <a href="tel:+14045550187" style="color:var(--text-dim); text-decoration:none; transition:color 0.2s;">+1 (404) 555-0187</a><br>
-          <a href="mailto:shotbyjhar@gmail.com" style="color:var(--text-dim); text-decoration:none; transition:color 0.2s;">shotbyjhar@gmail.com</a>
+          Accra, Ghana<br><br>
+          <a href="tel:+233275021123" style="color:var(--text-dim); text-decoration:none; transition:color 0.2s;">+233 27 502 1123</a><br>
+          <a href="mailto:kiwi.goldservices@gmail.com" style="color:var(--text-dim); text-decoration:none; transition:color 0.2s;">kiwi.goldservices@gmail.com</a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="footer-copy">© 2026 JHARPER PHOTOGRAPHY. All rights reserved.</div>
+      <div class="footer-copy">© 2026 Kiwigold Photography. All rights reserved.</div>
       <div class="footer-bottom-links">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>
@@ -1547,6 +1834,19 @@ footer {
   <button class="lightbox-prev" onclick="lightboxNav(-1)">‹</button>
   <img class="lightbox-img" id="lightboxImg" src="" alt=""/>
   <button class="lightbox-next" onclick="lightboxNav(1)">›</button>
+</div>
+
+<!-- FILM MODAL -->
+<div class="film-modal" id="filmModal" onclick="if(event.target===this)closeFilmModal()">
+  <div class="film-modal-inner">
+    <button class="film-modal-close" onclick="closeFilmModal()">✕</button>
+    <img class="film-modal-img" id="filmModalImg" src="" alt=""/>
+    <div class="film-modal-body">
+      <h3 class="film-modal-title" id="filmModalTitle"></h3>
+      <p class="film-modal-text" id="filmModalText"></p>
+      <a class="btn-primary" id="filmModalLink" href="https://www.instagram.com/kiwigoldphotography" target="_blank">Watch on Instagram</a>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -1569,6 +1869,9 @@ function showPage(id) {
   });
   window.scrollTo(0, 0);
   if (id === 'gallery') renderGallery(currentFilter);
+  if (id === 'films') renderFilms();
+  /* keep the URL in sync so a refresh (or shared link) lands on this page */
+  history.replaceState(null, '', id === 'home' ? window.location.pathname + window.location.search : '#' + id);
   setTimeout(initReveal, 100);
 }
 
@@ -1587,47 +1890,59 @@ setInterval(() => goSlide(currentSlide + 1), 6000);
 
 /* ── GALLERY DATA ── */
 const galleryData = [
-  // ── Weddings ──
-  { src: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=85', cat: 'weddings', caption: 'Eternal Vows' },
-  { src: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700&q=85', cat: 'weddings', caption: 'Golden Hour Ceremony' },
-  { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85', cat: 'weddings', caption: 'Whispering Vows' },
-  { src: 'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=700&q=85', cat: 'weddings', caption: 'First Dance' },
-  { src: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=85', cat: 'weddings', caption: 'Together Forever' },
-  { src: 'https://images.unsplash.com/photo-1550005809-91ad75fb315f?w=700&q=85', cat: 'weddings', caption: 'Bloom & Bliss' },
-  { src: 'https://images.unsplash.com/photo-1525772764200-be829a350797?w=700&q=85', cat: 'weddings', caption: 'Sacred Promise' },
-  { src: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=700&q=85', cat: 'weddings', caption: 'Bridal Grace' },
+  // ── Weddings (Ceremony & Reception) ──
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782221617/0A9A462b2_dzki1h.jpg', cat: 'weddings', caption: 'Eternal Vows' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360754/WhatsApp_Image_2026-06-25_at_3.14.30_AM_3_yzqb9u.jpg', cat: 'weddings', caption: 'Golden Hour Ceremony' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360763/IMG_9476.JPG_ngslc0.jpg', cat: 'weddings', caption: 'Whispering Vows' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782233114/0A9A1534_l7moek.jpg', cat: 'weddings', caption: 'First Dance' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222550/0A9A5316_rrvhyd.jpg', cat: 'weddings', caption: 'Together Forever' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360718/IMG_7403.JPG_mlfr2e.jpg', cat: 'weddings', caption: 'Bloom & Bliss' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782221596/0A9A1392_tn0wjh.jpg', cat: 'weddings', caption: 'Sacred Promise' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782233123/IMG_6727_rwsde9.jpg', cat: 'weddings', caption: 'Bridal Grace' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782261678/0A9A7566_rn4fdg.jpg', cat: 'weddings', caption: 'The Proposal' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782261667/_A9A4666_emye5y.jpg', cat: 'weddings', caption: 'Timeless' },
 
-  // ── Portraits ──
-  { src: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=700&q=85', cat: 'portraits', caption: 'Strength & Grace' },
-  { src: 'https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=700&q=85', cat: 'portraits', caption: 'Quiet Power' },
-  { src: 'https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=700&q=85', cat: 'portraits', caption: 'The Dreamer' },
-  { src: 'https://images.unsplash.com/photo-1516914943479-89db7d9ae7f2?w=700&q=85', cat: 'portraits', caption: 'Timeless' },
-  { src: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=85', cat: 'portraits', caption: 'Luminous' },
-  { src: 'https://images.unsplash.com/photo-1531927557220-a9e23c1e4794?w=700&q=85', cat: 'portraits', caption: 'Inner Light' },
-  { src: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&q=85', cat: 'portraits', caption: 'Golden Soul' },
-  { src: 'https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?w=700&q=85', cat: 'portraits', caption: 'Modern Muse' },
+  // ── Corporate Events ──
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782266237/KG013673_f8khjf.jpg', cat: 'corporate', caption: 'Leadership Summit' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782264972/8F5A0087_iugy74.jpg', cat: 'corporate', caption: 'Panel Discussion' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782265872/_A9A9395_ij5rvj.jpg', cat: 'corporate', caption: 'Launch' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782265701/8F5A0282_icialf.jpg', cat: 'corporate', caption: 'Product Showcase' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782264969/_A9A6239_ehgflg.jpg', cat: 'corporate', caption: 'Team Portrait' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782264971/_A9A6221_rdvzng.jpg', cat: 'corporate', caption: 'Soft Focus' },
 
-  // ── Events ──
-  { src: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&q=85', cat: 'events', caption: 'Grand Celebration' },
-  { src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85', cat: 'events', caption: 'Corporate Gala' },
-  { src: 'https://images.unsplash.com/photo-1505236858219-8359eb29e329?w=700&q=85', cat: 'events', caption: 'Special Occasion' },
-  { src: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=700&q=85', cat: 'events', caption: 'Festival Nights' },
-  { src: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=700&q=85', cat: 'events', caption: 'Live Moments' },
+  // ── Portrait ──
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222550/0A9A826b4_fi36kb.jpg', cat: 'portrait', caption: 'Silk & Shadow' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222526/0A9A99543_tr0n9s.jpg', cat: 'portrait', caption: 'Desert Reverie' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782263706/_A9A9509_gmbvp3.jpg', cat: 'portrait', caption: 'Urban Elegance' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222581/0A9A0142_oixqp0.jpg', cat: 'portrait', caption: 'Avant Garde' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782263707/0A9A3519_1_rgwy1c.jpg', cat: 'portrait', caption: 'Couture Dreams' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782223250/0A9A4269_ufh07e.jpg', cat: 'portrait', caption: 'City Chic' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222524/_A9A0911_pnzzit.jpg', cat: 'portrait', caption: 'Honor' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782221624/_A9A1089_jgisfe.jpg', cat: 'portrait', caption: 'Editorial Edge' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782263700/0A9A6645_hplbqu.jpg', cat: 'portrait', caption: 'Strength & Grace' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782264368/0A9A3852_biuufr.jpg', cat: 'portrait', caption: 'Quiet Power' },
 
-  // ── Brand / Corporate ──
-  { src: 'https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=700&q=85', cat: 'corporate', caption: 'Product Stories' },
-  { src: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=700&q=85', cat: 'corporate', caption: 'Leadership Portrait' },
-  { src: 'https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?w=700&q=85', cat: 'corporate', caption: 'Professional Edge' },
-  { src: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=85', cat: 'corporate', caption: 'Creative Space' },
-
-  // ── Videos ──
-  { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85', cat: 'videos', type: 'video', caption: 'Wedding Film — Kojo & Ama', duration: '4:32', tag: 'Wedding Film' },
-  { src: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&q=85', cat: 'videos', type: 'video', caption: 'Brand Campaign — Kente Collective', duration: '2:15', tag: 'Brand Video' },
-  { src: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&q=85', cat: 'videos', type: 'video', caption: 'Event Highlights — Grand Gala 2024', duration: '3:48', tag: 'Event Film' },
-  { src: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=85', cat: 'videos', type: 'video', caption: 'Drone Aerial — Atlanta Skyline', duration: '1:55', tag: 'Drone Reel' },
-  { src: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=700&q=85', cat: 'videos', type: 'video', caption: 'Festival Coverage — AfroFest 2024', duration: '5:10', tag: 'Event Film' },
-  { src: 'https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=700&q=85', cat: 'videos', type: 'video', caption: 'Product Reel — Studio Shoot BTS', duration: '2:40', tag: 'BTS Video' },
+  // ── Moments ──
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222570/0A9A0202_jxlhz9.jpg', cat: 'moments', caption: 'Quiet Details' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782221599/_A9A4221_kmijin.jpg', cat: 'moments', caption: 'Endings' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782262873/_A9A4437_gow97x.jpg', cat: 'moments', caption: 'voices of love' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782221616/_A9A6295_iq9dvi.jpg', cat: 'moments', caption: 'Beautiful Glance' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222542/0A9A0274_iiea8p.jpg', cat: 'moments', caption: 'Candid Joy' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782262322/_A9A1584_tri6hu.jpg', cat: 'moments', caption: 'Family & Love' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222533/0A9A7311_xukzfs.jpg', cat: 'moments', caption: 'Grads' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360741/IMG_5416.JPG_g7bqbf.jpg', cat: 'engagement', caption: 'Classy Hour' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782222745/0A9A0100_zot4kz.jpg', cat: 'engagement', caption: 'The Ring Moment' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360703/34170006-F809-4CE6-A753-EA16B317A12B.JPG_wnzrfz.jpg', cat: 'engagement', caption: 'Love in Bloom' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360707/IMG_4719.JPG_ndfk69.jpg', cat: 'engagement', caption: 'Beginnings' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360678/IMG_0276.JPG_g5wxum.jpg', cat: 'engagement', caption: ' Serenade' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360682/IMG_0403.JPG_yecafn.jpg', cat: 'engagement', caption: 'Written in the Stars' },
+  { src: 'https://res.cloudinary.com/dsrigtvy4/image/upload/v1782360715/IMG_7259.JPG_qhfbcz.jpg', cat: 'engagement', caption: 'Forever Starts Here' },
 ];
+
+const galleryTagLabels = {
+  corporate: 'Corporate', weddings: 'Weddings', portrait: 'Portrait',
+  moments: 'Moments', engagement: 'Engagement'
+};
 
 let currentFilter = 'all';
 let lightboxIndex = 0;
@@ -1636,32 +1951,61 @@ let lightboxItems = [];
 function renderGallery(filter) {
   currentFilter = filter;
   const items = filter === 'all' ? galleryData : galleryData.filter(i => i.cat === filter);
-  lightboxItems = items.filter(i => i.type !== 'video');
+  lightboxItems = items;
   const grid = document.getElementById('galleryGrid');
-  grid.innerHTML = items.map((item, idx) => {
-    if (item.type === 'video') {
-      return `
-        <div class="video-card" onclick="alert('Video player coming soon! Contact us via WhatsApp to request full videos.')">
-          <img src="${item.src}" alt="${item.caption}" loading="lazy"/>
-          <div class="video-badge">▶ ${item.tag}</div>
-          <div class="video-play-btn"><div class="video-play-icon"></div></div>
-          <div class="video-duration">${item.duration}</div>
-          <div class="video-overlay"><span class="video-caption">${item.caption}</span></div>
-        </div>`;
-    }
-    const photoIdx = lightboxItems.indexOf(item);
-    return `
-      <div class="photo-card" onclick="openLightbox(${photoIdx})">
-        <img src="${item.src}" alt="${item.caption}" loading="lazy"/>
-        <div class="photo-overlay"><span class="photo-caption">${item.caption}</span></div>
-      </div>`;
-  }).join('');
+  grid.innerHTML = items.map((item, idx) => `
+    <div class="photo-card" onclick="openLightbox(${idx})">
+      <button class="card-nav card-nav-prev" onclick="event.stopPropagation(); galleryCardNav(${idx}, -1)" aria-label="Previous image">&#8249;</button>
+      <button class="card-nav card-nav-next" onclick="event.stopPropagation(); galleryCardNav(${idx}, 1)" aria-label="Next image">&#8250;</button>
+      <img src="${item.src}" alt="${item.caption}" loading="lazy"/>
+      <div class="photo-overlay"><span class="photo-caption">${item.caption}</span></div>
+    </div>
+  `).join('');
 }
 
 function filterGallery(filter, btn) {
   document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   renderGallery(filter);
+}
+
+/* ── FILMS DATA ── */
+const filmsData = [
+  { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=85', cat: 'Highlight Film', title: 'Ama & Kojo — The Wedding Film', duration: '4:32', text: 'A cinematic highlight reel from a beautiful Accra wedding, set to a score that carries every laugh and tear of the day.' },
+  { src: 'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=85', cat: 'Full Film', title: 'The Asante Wedding — Full Story', duration: '18:14', text: 'The complete wedding film, from morning preparations to the final dance, told exactly as it unfolded.' },
+  { src: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=85', cat: 'Engagement Film', title: 'Efua & Kwame — Say Yes', duration: '2:48', text: 'A short, joyful film capturing the moment a question became a promise.' },
+  { src: 'https://images.unsplash.com/photo-1550005809-91ad75fb315f?w=800&q=85', cat: 'Highlight Film', title: 'Golden Hour Vows', duration: '3:57', text: 'Soft light, quiet vows, and a celebration that carried on long after sunset.' },
+  { src: 'https://images.unsplash.com/photo-1525772764200-be829a350797?w=800&q=85', cat: 'Destination Film', title: 'Coastal Wedding — Cape Coast', duration: '5:21', text: 'Ocean breeze, white sand, and a love story told against the Ghanaian coastline.' },
+  { src: 'https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&q=85', cat: 'Reception Film', title: 'The Reception — Joy in Motion', duration: '3:10', text: 'Dance floor energy, toasts, and the kind of celebration that lingers in memory.' },
+];
+
+function renderFilms() {
+  const grid = document.getElementById('filmsGrid');
+  grid.innerHTML = filmsData.map((f, idx) => `
+    <div class="film-card" onclick="openFilmModal(${idx})">
+      <img src="${f.src}" alt="${f.title}" loading="lazy"/>
+      <div class="film-overlay">
+        <div class="film-top"><span class="film-duration">${f.duration}</span></div>
+        <div class="film-play"></div>
+        <div class="film-bottom">
+          <div class="film-cat">${f.cat}</div>
+          <div class="film-title">${f.title}</div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+function openFilmModal(idx) {
+  const f = filmsData[idx];
+  document.getElementById('filmModalImg').src = f.src;
+  document.getElementById('filmModalTitle').textContent = f.title;
+  document.getElementById('filmModalText').textContent = f.text;
+  document.getElementById('filmModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeFilmModal() {
+  document.getElementById('filmModal').classList.remove('open');
+  document.body.style.overflow = '';
 }
 
 /* ── LIGHTBOX ── */
@@ -1679,23 +2023,35 @@ function lightboxNav(dir) {
   lightboxIndex = (lightboxIndex + dir + lightboxItems.length) % lightboxItems.length;
   document.getElementById('lightboxImg').src = lightboxItems[lightboxIndex].src;
 }
+
+/* ── GALLERY CARD IN-PLACE NAV ── */
+function galleryCardNav(idx, dir) {
+  const total = lightboxItems.length;
+  const newIdx = (idx + dir + total) % total;
+  const cards = document.querySelectorAll('#galleryGrid .photo-card');
+  // Swap the image and caption on the current card
+  const card = cards[idx];
+  const img = card.querySelector('img');
+  const caption = card.querySelector('.photo-caption');
+  const item = lightboxItems[newIdx];
+  // Fade out → swap → fade in
+  img.style.transition = 'opacity 0.25s';
+  img.style.opacity = '0';
+  setTimeout(() => {
+    img.src = item.src;
+    img.alt = item.caption;
+    if (caption) caption.textContent = item.caption;
+    // Update arrow onclick indices to track the new item
+    card.querySelector('.card-nav-prev').setAttribute('onclick', `event.stopPropagation(); galleryCardNav(${idx}, -1)`);
+    card.querySelector('.card-nav-next').setAttribute('onclick', `event.stopPropagation(); galleryCardNav(${idx}, 1)`);
+    card.setAttribute('onclick', `openLightbox(${newIdx})`);
+    img.style.opacity = '1';
+  }, 220);
+}
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'Escape') { closeLightbox(); closeFilmModal(); }
   if (e.key === 'ArrowLeft') lightboxNav(-1);
   if (e.key === 'ArrowRight') lightboxNav(1);
-});
-
-/* ── 3D TILT CARDS ── */
-document.querySelectorAll('.tilt-3d').forEach(card => {
-  card.addEventListener('mousemove', (e) => {
-    const r = card.getBoundingClientRect();
-    const px = (e.clientX - r.left) / r.width - 0.5;
-    const py = (e.clientY - r.top) / r.height - 0.5;
-    card.style.transform = `perspective(900px) rotateX(${-py * 10}deg) rotateY(${px * 10}deg) translateZ(6px)`;
-  });
-  card.addEventListener('mouseleave', () => {
-    card.style.transform = 'perspective(900px) rotateX(0) rotateY(0) translateZ(0)';
-  });
 });
 
 /* ── SCROLL REVEAL ── */
@@ -1712,12 +2068,13 @@ initReveal();
 function animateCounters() {
   document.querySelectorAll('.stat-num[data-count]').forEach(el => {
     const target = parseInt(el.dataset.count);
+    const suffix = el.dataset.suffix || '';
     let current = 0;
     const step = Math.max(1, Math.floor(target / 60));
     const timer = setInterval(() => {
       current = Math.min(current + step, target);
-      el.textContent = current + (el.dataset.count === '98' ? '%' : el.dataset.count === '17' ? 'K+' : '+');
-      if (current >= target) { el.textContent = target + (el.dataset.count === '98' ? '%' : el.dataset.count === '17' ? 'K+' : '+'); clearInterval(timer); }
+      el.textContent = current + suffix;
+      if (current >= target) { clearInterval(timer); }
     }, 25);
   });
 }
@@ -1735,8 +2092,8 @@ function sendWhatsApp(e) {
   const type = document.getElementById('bkType').value;
   const date = document.getElementById('bkDate').value;
   const msg = document.getElementById('bkMessage').value;
-  const text = `Hello JHARPER PHOTOGRAPHY! I'd like to book a session.\n\n*Name:* ${name || 'N/A'}\n*Phone:* ${phone || 'N/A'}\n*Session Type:* ${type || 'N/A'}\n*Date:* ${date || 'N/A'}\n*Message:* ${msg || 'N/A'}`;
-  window.open('https://wa.me/14045550187?text=' + encodeURIComponent(text), '_blank');
+  const text = `Hello Kiwigold Photography! I'd like to book a session.\n\n*Name:* ${name || 'N/A'}\n*Phone:* ${phone || 'N/A'}\n*Session Type:* ${type || 'N/A'}\n*Date:* ${date || 'N/A'}\n*Message:* ${msg || 'N/A'}`;
+  window.open('https://wa.me/233275021123?text=' + encodeURIComponent(text), '_blank');
 }
 function submitBooking() {
   alert('Thank you! We\'ll be in touch within 24 hours. ✦');
@@ -1765,6 +2122,17 @@ const backTopBtn = document.getElementById('backTop');
 window.addEventListener('scroll', () => {
   backTopBtn.classList.toggle('visible', window.scrollY > 400);
 });
+
+/* ── RESTORE PAGE ON LOAD/REFRESH ── */
+const validPages = ['home', 'gallery', 'films', 'about', 'pricing', 'book', 'contact'];
+function syncPageFromHash() {
+  const id = window.location.hash.replace('#', '');
+  if (validPages.includes(id) && id !== 'home') {
+    showPage(id);
+  }
+}
+syncPageFromHash();
+window.addEventListener('hashchange', syncPageFromHash);
 </script>
 </body>
 </html>
